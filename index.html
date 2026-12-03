@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width,initial-scale=1" name="viewport">
+        <title>WeatherFlow | Tempo</title>
+        <link href="./css/style.css" rel="stylesheet">
+        <meta content="Aplicação de previsão meteorológica." name="description">
+        <script defer="True" src="./js/app.js"></script>
+    </head>
+    <body>
+        <header><strong>◉ WeatherFlow</strong><span class="pill">Open-Meteo</span></header>
+        <main>
+            <span class="eyebrow">Seu clima, em tempo real</span>
+            <h2>O que o céu reserva hoje?</h2>
+            <form class="row" id="search"><input aria-label="Cidade" id="city" placeholder="Digite uma cidade" required=""/><button>Buscar</button><button class="secondary" id="geo" type="button">Minha localização</button></form>
+            <div class="row" id="matches" style="margin:12px 0"></div>
+            <p id="status" role="status">Buscando previsão inicial…</p>
+            <div class="row" id="favorites"></div>
+            <section class="card weather section" hidden="" id="current">
+                <div class="row between">
+                    <div>
+                        <span class="eyebrow" id="place"></span>
+                        <h1 id="temp"></h1>
+                        <p id="condition"></p>
+                    </div>
+                    <div class="sun" id="symbol"></div>
+                    <button class="secondary" id="save">☆ Favoritar</button>
+                </div>
+                <div class="grid" id="metrics"></div>
+            </section>
+            <section hidden="" id="forecast">
+                <h2>Próximos 7 dias</h2>
+                <div class="grid days" id="days"></div>
+                <div class="card section">
+                    <h3>Temperatura máxima e mínima (°C)</h3>
+                    <canvas aria-label="Gráfico de temperaturas" class="chart" height="220" id="chart" width="900"></canvas>
+                </div>
+            </section>
+        </main>
+        <footer>Dados meteorológicos: <a href="https://open-meteo.com/">Open-Meteo</a> · Previsões sujeitas a alterações.<br/>Projeto pessoal de Rahuan Rebello · Demonstração de portfólio</footer>
+    </body>
+</html>
