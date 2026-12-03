@@ -21,7 +21,7 @@ Praticar consumo de APIs REST, programação assíncrona e visualização de dad
 
 ## Demonstração
 
-[Acessar o projeto](https://rahuan-rebello.github.io/weatherflow/)
+[Acessar o projeto](https://rahuan-rebello.github.io/Weatherflow/)
 
 A demonstração online poderá ser acessada pelo GitHub Pages após a publicação.
 
